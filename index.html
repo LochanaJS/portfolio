@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A.G.J.S. Lochana | Data Science Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for professional modern icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-logo">A.G.J.S. Lochana</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero / About Section -->
+    <section id="about" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-images">
+                <div class="image-frame main-frame">
+                    <img src="C:\Users\jsloc\Downloads\Portfolio\images\photo1.png.png" alt="A.G.J.S. Lochana Standing Portrait">
+                </div>
+            </div>
+            <div class="hero-text">
+                <span class="badge">Data Science Graduate</span>
+                <h1>A.G.J.S. Lochana</h1>
+                <p class="subtitle">Transforming raw data into actionable enterprise intelligence.</p>
+                <p class="summary-para">
+                    Detail-oriented and analytical Data Science graduate with a strong foundation in data analytics, statistical modeling, and database management. Proficient in leveraging Python, MySQL, and Power BI to extract actionable insights and design data-driven solutions. Proven research capability as a co-authored researcher in higher education skill development.
+                </p>
+                <div class="social-cta">
+                    <a href="https://www.linkedin.com/in/lochana-js-042000620lochi" target="_blank" class="btn btn-primary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://github.com/LochanaJS" target="_blank" class="btn btn-secondary"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="#contact" class="btn btn-outline">Hire Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Graduating September 2026</span>
+                        <h3>BSc (Hons) Data Science (Top-up)</h3>
+                        <p class="institution">London Metropolitan University</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Graduated September 2025</span>
+                        <h3>Pearson BTEC Level 5 Higher National Diploma in Computing (Data Analytics)</h3>
+                        <p class="institution">ESOFT UNI, Kandy</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Graduated 2024</span>
+                        <h3>Diploma in Information Technology</h3>
+                        <p class="institution">ESOFT Metro Campus</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 (2023)</span>
+                        <h3>G.C.E. Ordinary Level</h3>
+                        <p class="institution">St. Andrews Girls College, Nawalapitiya</p>
+                        <span class="badge-mini">Results: A2 / B4 / C3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Publications Section -->
+    <section id="publications" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-book"></i> Publications</h2>
+            <div class="publication-card">
+                <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
+                <div class="pub-details">
+                    <span class="pub-role">Co-Author</span>
+                    <h3>Impact of Knowledge Management and Sharing in Higher Education: A Novel Analysis of its Role in Transforming Students' Soft Skill Development</h3>
+                    <p class="pub-venue"><i class="fas fa-calendar-alt"></i> 9th CIPM International Research Symposium &bull; 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-project-diagram"></i> Featured Projects</h2>
+            <p class="section-subtitle">Click on a project to reveal deep architectural metrics and technical stack execution details.</p>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" onclick="toggleDetails('proj1')">
+                    <div class="project-header">
+                        <h3>Pet Pulse AI</h3>
+                        <span class="proj-category">Veterinary Decision Support System</span>
+                    </div>
+                    <p class="project-brief">A localized, multi-modal, web-based decision-support platform designed for private veterinary clinics in Sri Lanka to shift pet healthcare from reactive treatment to proactive, preventive care.</p>
+                    <div class="tech-tags">
+                        <span>FastAPI</span><span>Python</span><span>XGBoost</span><span>SHAP</span><span>CNN</span><span>Ollama (Llama 3)</span><span>SQL</span>
+                    </div>
+                    <div id="proj1" class="project-details-expanded">
+                        <h4>Key Functionalities & Outcomes:</h4>
+                        <ul>
+                            <li>Integrated a structured blood report pathology engine with an automated radiographic image scanner.</li>
+                            <li>Featured a Role-Based Access Control (RBAC) administrative dashboard and an automated appointment booking system with a secure advance payment gateway.</li>
+                            <li>Utilized Explainable AI (XAI) to break down predictive clinical indicators.</li>
+                            <li>Successfully delivered automated cancer risk profiling and X-ray abnormality detection with high processing efficiency, completely eliminating external API dependencies for absolute data privacy and cost sustainability.</li>
+                        </ul>
+                    </div>
+                    <div class="expand-prompt">Click to expand / collapse architectural insights</div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" onclick="toggleDetails('proj2')">
+                    <div class="project-header">
+                        <h3>Yelp Business Analytics</h3>
+                        <span class="proj-category">Big Data & Visualization</span>
+                    </div>
+                    <p class="project-brief">A big data analytics and visualization platform designed to process massive business datasets, identifying hidden operational patterns and consumer trends to optimize commercial performance.</p>
+                    <div class="tech-tags">
+                        <span>PySpark</span><span>Apache Spark</span><span>Hadoop HDFS</span><span>Python</span><span>Pandas</span><span>Seaborn</span>
+                    </div>
+                    <div id="proj2" class="project-details-expanded">
+                        <h4>Key Functionalities & Outcomes:</h4>
+                        <ul>
+                            <li>Implemented scalable data preprocessing pipelines and structured querying for deep domain analysis.</li>
+                            <li>Created interactive dashboards to visualize complex commercial metrics.</li>
+                            <li>Delivered a fully optimized analytical pipeline capable of processing large-scale datasets within seconds, producing actionable business intelligence insights and predictive market analytics.</li>
+                        </ul>
+                    </div>
+                    <div class="expand-prompt">Click to expand / collapse architectural insights</div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" onclick="toggleDetails('proj3')">
+                    <div class="project-header">
+                        <h3>Smart Event Management & Ticketing</h3>
+                        <span class="proj-category">Enterprise Digital Platform</span>
+                    </div>
+                    <p class="project-brief">An enterprise-grade digital ticketing and event organization platform aimed at automating administrative workflows, optimizing resource utilization, and streamlining booking experiences.</p>
+                    <div class="tech-tags">
+                        <span>Python</span><span>MVC Frameworks</span><span>SQL</span><span>Payment Gateways</span>
+                    </div>
+                    <div id="proj3" class="project-details-expanded">
+                        <h4>Key Functionalities & Outcomes:</h4>
+                        <ul>
+                            <li>Implemented secure user authentication and an interactive scheduling module for real-time seat or slot allocations.</li>
+                            <li>Built a secure digital transaction gateway for automated billings and an administrative oversight ledger to track operational performance.</li>
+                            <li>Achieved a highly scalable scheduling ecosystem that successfully reduced processing latency, eliminated booking conflicts, and minimized revenue loss.</li>
+                        </ul>
+                    </div>
+                    <div class="expand-prompt">Click to expand / collapse architectural insights</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-tools"></i> Professional Expertise & Skills</h2>
+            <div class="skills-wrapper">
+                <!-- Technical Skills -->
+                <div class="skills-block">
+                    <h3>Technical Domain Matrix</h3>
+                    <div class="skill-category">
+                        <h4><i class="fas fa-code text-accent"></i> Languages</h4>
+                        <div class="skill-chips"><span>Python</span><span>SQL</span><span>C#</span></div>
+                    </div>
+                    <div class="skill-category">
+                        <h4><i class="fas fa-chart-bar text-accent"></i> Analytics & Visualization</h4>
+                        <div class="skill-chips"><span>Power BI</span><span>SPSS</span><span>Excel (Advanced)</span><span>Google Colab</span></div>
+                    </div>
+                    <div class="skill-category">
+                        <h4><i class="fas fa-palette text-accent"></i> UI/UX Design</h4>
+                        <div class="skill-chips"><span>Figma</span><span>Visual Studio</span><span>Visual Studio Code</span></div>
+                    </div>
+                    <div class="skill-category">
+                        <h4><i class="fas fa-brain text-accent"></i> Core Methodologies</h4>
+                        <div class="skill-chips"><span>Data Cleaning</span><span>Data Mining</span><span>Statistical Analysis</span><span>Quantitative & Qualitative Analysis</span><span>Research Methodology</span></div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills & Communication -->
+                <div class="skills-block">
+                    <h3>Execution & Soft Capabilities</h3>
+                    <div class="skill-chips core-soft-chips">
+                        <span><i class="fas fa-lightbulb"></i> Problem Solving</span>
+                        <span><i class="fas fa-microscope"></i> Analytical Thinking</span>
+                        <span><i class="fas fa-hourglass-half"></i> Time Management</span>
+                        <span><i class="fas fa-bolt"></i> Fast Learning</span>
+                        <span><i class="fas fa-comments"></i> Effective Communication</span>
+                        <span><i class="fas fa-users"></i> Team Work & Collaboration</span>
+                        <span><i class="fas fa-shield-alt"></i> Adaptability & Work Ethic</span>
+                    </div>
+
+                    <h3 style="margin-top: 2rem;">Linguistic Fluency</h3>
+                    <div class="language-bar">
+                        <div class="lang-info"><span>English</span><span>Professional Professional Proficiency</span></div>
+                        <div class="bar-container"><div class="bar-fill" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="language-bar">
+                        <div class="lang-info"><span>Sinhala</span><span>Native / Bilingual</span></div>
+                        <div class="bar-container"><div class="bar-fill" style="width: 100%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Contact & Reference Section -->
+    <section id="contact" class="section">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2 class="section-title"><i class="fas fa-envelope"></i> Get In Touch</h2>
+                <p>Recruiters can contact me directly using any of the structural avenues below. I am actively seeking data science and data engineering positions.</p>
+                
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+94741355212">+94 74 135 5212</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:jslochana@gmail.com">jslochana@gmail.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Kandy, Central Province, Sri Lanka</li>
+                </ul>
+            </div>
+
+            <div class="reference-card">
+                <h3>Academic & Professional Reference</h3>
+                <div class="ref-profile">
+                    <div class="ref-avatar"><i class="fas fa-user-tie"></i></div>
+                    <div class="ref-details">
+                        <h4>Nuwangi De Alwis</h4>
+                        <p class="ref-title">IT Lecturer</p>
+                        <p class="ref-inst">ESOFT UNI, Kandy</p>
+                        <p class="ref-meta"><i class="fas fa-envelope"></i> <a href="mailto:nuwangi.alwis@esoft.lk">nuwangi.alwis@esoft.lk</a></p>
+                        <p class="ref-meta"><i class="fas fa-phone"></i> +94 770065287</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 A.G.J.S. Lochana. All Rights Reserved. Built securely using clean architecture principles in Visual Studio Code.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive JS Logic -->
+    <script>
+        function toggleDetails(id) {
+            const detailBlock = document.getElementById(id);
+            if (detailBlock.style.display === "block") {
+                detailBlock.style.display = "none";
+            } else {
+                detailBlock.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>
